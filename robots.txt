@@ -1,0 +1,29 @@
+User-agent: *
+Allow: /
+
+# 明確歡迎 AI 搜尋引擎與助理爬蟲索引品牌與文化內容
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+Sitemap: https://pdauser123-art.github.io/leaderhappy/sitemap.xml
